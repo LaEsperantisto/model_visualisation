@@ -1,0 +1,106 @@
+{
+  "models": [
+    {
+      "id": "woman-clothed",
+      "file": "models/woman-clothed.glb",
+      "name": "Adult woman — clothed",
+      "kind": "clothed",
+      "sex": "female",
+      "anatomy": "clothed: sports top, leggings",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "Grab3D, \"Woman Base Mesh\" — https://grab3d.com/models/characters/woman-base-character/",
+      "description": "Realistic neutral adult female figure, 1.70 m, hair in a bun, taupe sports top, black leggings, bare feet. One mesh, base-colour + metallic-roughness maps. No nude geometry under the clothing.",
+      "views": [
+        "front",
+        "back"
+      ]
+    },
+    {
+      "id": "woman-base",
+      "file": "models/woman-base.glb",
+      "name": "Adult woman — base mesh, textured",
+      "kind": "base mesh",
+      "sex": "female",
+      "anatomy": "nude female base mesh: breasts, hips, mons and labial cleft; no fine genital detail; long hair on separate alpha-masked cards",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "Mesh: Innerscene “Female base mesh - 3D Person, Rigged A-pose” (CC0, built from MakeHuman CC0 system assets) — https://www.innerscene.com/tools/library/3d-parts/female-base-mesh-3d-person-rigged-a-pose-dba97ed5. Skin map: MakeHuman system asset young_caucasian_female / young_lightskinned_female_diffuse.png (CC0). Hair: MakeHuman system asset hair/long01 (CC0) — both from https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "description": "Neutral adult female base mesh in A-pose, 1.59 m, 35.7k body triangles wearing the MakeHuman full-body skin map (2048 px diffuse: face, areolae, pubic region, hands and feet islands), plus 4.1k alpha-masked hair-card triangles with their own 2048 px diffuse-with-alpha map. Built with tools/texturise_glb.py (--map for the skin, --part for the hair); the source file's 163-bone skeleton is not carried over. Other CC0 MakeHuman skins (young_african_female, young_asian_female, middleage_*, old_*) and haircuts (bob01, bob02, short01-04, ponytail01, braid01, afro01) swap in with one command.",
+      "views": [
+        "front",
+        "back"
+      ]
+    },
+    {
+      "id": "woman-base-dark",
+      "file": "models/woman-base-dark.glb",
+      "name": "Adult woman — base mesh, textured (dark skin)",
+      "kind": "base mesh",
+      "sex": "female",
+      "anatomy": "same geometry as the light-skinned base mesh: mons and labial cleft, no fine genital detail, same long hair",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "Mesh: Innerscene “Female base mesh - 3D Person, Rigged A-pose” (CC0, built from MakeHuman CC0 system assets). Skin map: MakeHuman system asset young_african_female / young_darkskinned_female_diffuse.png (CC0) — https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "description": "The same A-pose female base mesh and hair under the young_african_female skin map: 35.7k body triangles, 4.1k hair-card triangles, two embedded 2048 px maps. Produced by swapping --map in tools/texturise_glb.py, which is how any other CC0 MakeHuman skin becomes another model entry.",
+      "views": [
+        "front",
+        "back"
+      ]
+    },
+    {
+      "id": "man-clothed",
+      "file": "models/man-clothed.glb",
+      "name": "Adult man — clothed",
+      "kind": "clothed",
+      "sex": "male",
+      "anatomy": "clothed: t-shirt, shorts",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "Grab3D, \"Man Base Mesh\" — https://grab3d.com/models/characters/man-base-character/",
+      "description": "Realistic neutral adult male figure, 1.80 m, heather taupe t-shirt, charcoal shorts, bare feet. Clothing is baked into the single mesh, so it cannot be removed at runtime and no genital geometry exists underneath.",
+      "views": [
+        "front",
+        "back"
+      ]
+    },
+    {
+      "id": "man-base",
+      "file": "models/man-base.glb",
+      "name": "Adult man — base mesh, rigged",
+      "kind": "base mesh",
+      "sex": "male",
+      "anatomy": "nude mannequin: NO genital geometry",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "orange-juice-games (itch.io/male-base-mesh), CC0 re-upload by BoQsc — https://github.com/BoQsc/Godot-3D-Male-Base-Mesh",
+      "description": "Low-poly T-pose male base mesh (1.2k verts / 1.8k tris) with a 58-bone armature and UVs, supplied without texture maps — the viewer applies a skin-tone material. Geometry check: the pelvis is a smooth mannequin surface, this mesh does NOT carry genital anatomy.",
+      "views": [
+        "front",
+        "side"
+      ],
+      "yaw": -90,
+      "material": {
+        "color": "#c89b7c",
+        "roughness": 0.62
+      }
+    },
+    {
+      "id": "man-anatomical",
+      "file": "models/man-anatomical.glb",
+      "name": "Adult man — base mesh with genitals",
+      "kind": "base mesh",
+      "sex": "male",
+      "anatomy": "nude male: modelled penis (shaft, glans) and testes; no facial or muscle detail",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "Body: orange-juice-games male base mesh (CC0). Genital shell generated by tools/organ_gen.py and fused by tools/fuse_anatomy.py in this repository, so no third-party anatomy scan is involved.",
+      "description": "The CC0 male base mesh, subdivided twice and Laplacian-smoothed, with an anatomical shell attached at the pubis: 95 mm shaft with a glans flare, two testes on spermatic cords hanging in front of the thighs. Body and anatomy are separate primitives with their own materials (skin tan, mucosa pink). Fidelity follows the source mesh: a modelled anatomical reference at 1.2k-vertex resolution, not a scan, and the groin blend is the weakest area. Regenerate with tools/organ_gen.py then tools/fuse_anatomy.py --part-shaft y --length 0.085 --tilt 0.42.",
+      "views": [
+        "front",
+        "side"
+      ],
+      "yaw": -90
+    }
+  ]
+}

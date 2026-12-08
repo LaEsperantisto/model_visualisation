@@ -84,9 +84,11 @@ dropped scan is still shaded instead of flat white.
 | `woman-base` | A-pose female base mesh, MakeHuman skin + hair maps | CC0 (Innerscene/MakeHuman) | 39 800 |
 | `woman-base-dark` | same mesh, dark-skin MakeHuman map | CC0 (Innerscene/MakeHuman) | 39 800 |
 | `man-anatomical` | male base mesh with modelled genital anatomy | CC0 (own file) | — |
+| `woman-body` | rigged textured female character, full skeleton | unknown (operator file) | 15 060 |
 
-Only CC0/CC-BY-SA assets are shipped: the repo is public, so non-commercial-licensed scans (the former
-CC BY-NC Venus Medici) were removed rather than redistributed.
+Third-party assets are CC0/CC-BY-SA only: the repo is public, so non-commercial-licensed scans (the former
+CC BY-NC Venus Medici) were removed rather than redistributed. `woman-body` is an operator-supplied file
+whose licence is not yet declared — set it in `public/models/manifest.json`.
 
 ### What is deliberately *not* here: photorealistic explicit anatomy
 

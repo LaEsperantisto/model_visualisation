@@ -101,6 +101,21 @@
         "side"
       ],
       "yaw": -90
+    },
+    {
+      "id": "woman-body",
+      "file": "models/woman_body.glb",
+      "name": "Adult woman — rigged character, textured",
+      "kind": "character",
+      "sex": "female",
+      "anatomy": "clothed: full-body suit; rigged skeleton (Head, neck, fingers), 1.77 m",
+      "license": "unknown",
+      "credit": "provided by the operator (woman_body.glb); declare the licence in models/manifest.json",
+      "description": "Rigged female character, 1.77 m: body, eyes and eyebrows as separate primitives with base-colour, normal and roughness maps. Full skeleton carried over from the source file.",
+      "views": [
+        "front",
+        "side"
+      ]
     }
   ]
 }

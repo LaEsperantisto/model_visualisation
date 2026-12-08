@@ -81,10 +81,10 @@
   <aside id="side">
     <h1>Models</h1>
     <div id="list"></div>
-    <p class="notice">Drop any <code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, <code>.fbx</code>,
-      <code>.ply</code> or <code>.stl</code> into <code>models/</code> and reload: it appears here automatically.
-      Add a block to <code>models/manifest.json</code> for name, licence and skin material, then run
-      <code>python3 tools/make_catalog.py</code> to regenerate <code>catalog.json</code>.</p>
+    <p class="notice">Models come from <code>public/models/manifest.json</code>: add a block for a new
+      <code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, <code>.fbx</code>, <code>.ply</code> or
+      <code>.stl</code> file, then run <code>python3 tools/make_catalog.py</code> to regenerate
+      <code>catalog.json</code>.</p>
   </aside>
   <main id="stage">
     <canvas id="gl"></canvas>
